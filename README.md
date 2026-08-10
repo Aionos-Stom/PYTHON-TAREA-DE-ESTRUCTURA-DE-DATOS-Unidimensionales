@@ -187,8 +187,6 @@ Día con venta máxima: Viernes ($150.00)
 ==================================================
 ```
 
-> Nota: en la versión actual del script, la línea impresa de “Día con venta máxima” tiene un detalle menor de formato (falta un paréntesis de cierre en el `print`). Esto no afecta los cálculos, pero sí la presentación visual del texto.
-
 ---
 
 ## Contexto educativo: conceptos que se practican
@@ -233,6 +231,6 @@ Este repositorio es útil para practicar:
 ---
 
 ## Conclusión
-Este proyecto es una base sólida para estudiantes que están iniciando en Python y desean dominar operaciones esenciales con listas y procesamiento de datos. A través de ejercicios simples pero representativos, se refuerzan buenas prácticas de programación estructurada, validación de entradas y análisis básico de información.
+Este proyecto es una base sólida para estudiantes que están iniciando en Python y desean dominar operaciones esenciales con listas y procesamiento de datos. A través de ejercicios simples pero efectivos, se adquieren las habilidades necesarias para abordar problemas más complejos.
 
 Si deseas ampliar el proyecto, puedes agregar validaciones adicionales, manejo de excepciones más completo, reportes con más métricas o integración con archivos para guardar resultados.
